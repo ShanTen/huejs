@@ -1,0 +1,21 @@
+{
+  "name": "huejs",
+  "version": "1.0.0",
+  "description": "An implementation of huepy for Node.js.",
+  "keywords": [
+    "huepy",
+    "colorama",
+    "terminal-color"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "www.github.com/shanten/huejs"
+  },
+  "license": "ISC",
+  "author": "shanten",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
